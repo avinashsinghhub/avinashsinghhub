@@ -5,9 +5,9 @@ Cloud Infrastructure & Modernization Architect
 
 ## Professional Focus
 
-I design and execute production-grade cloud modernization strategies for organizations transitioning from legacy on-premises infrastructure to secure, scalable AWS environments.
+I design and execute production-grade cloud modernization, migration, cost optimization, on prem to aws connectivity through direct connect and other strategies for organizations on a scalable AWS environments.
 
-My work spans infrastructure transformation, backup & disaster recovery engineering, security remediation, and performance optimization for mission-critical workloads.
+My work spans infrastructure transformation, dedicated private connectivity, security remediation, and performance optimization for mission-critical workloads.
 
 ---
 
@@ -27,13 +27,6 @@ My work spans infrastructure transformation, backup & disaster recovery engineer
 - Ransomware-resilient immutable storage
 - Disaster recovery drill design
 
-### Tally Hosting & Protection
-- Secure cloud-hosted Tally environments
-- Automated daily backups
-- Snapshot-based recovery models
-- Role-based access control
-- Encrypted hybrid access
-
 ### Security & Well-Architected Review
 - Post-breach infrastructure assessment
 - AWS security posture evaluation
@@ -48,31 +41,6 @@ My work spans infrastructure transformation, backup & disaster recovery engineer
 - Peak traffic optimization (exam-time scaling)
 - Right-sizing EC2 workloads
 - Cost-performance balancing
-
----
-
-## Selected Engagements
-
-### Enterprise Cloud Modernization
-- 20 TB archival migration with lifecycle cost optimization
-- 5 TB hot storage migration replacing legacy NAS
-- Centralized log archival and retention framework
-- Geo-redundant disaster recovery strategy
-- Compliance-ready infrastructure design
-
-### Security Remediation Project
-- Conducted Well-Architected security review after two security breaches
-- Identified IAM misconfigurations and exposure risks
-- Implemented least-privilege model
-- Performed infrastructure-wide vulnerability assessment
-- Introduced monitoring and automated alerting
-
-### Performance Optimization for Education Platform
-- Designed Auto Scaling Groups for exam peak load
-- Implemented Application Load Balancer
-- Improved uptime resilience
-- Right-sized compute resources
-- Reduced infrastructure waste while improving scalability
 
 ---
 
@@ -92,7 +60,12 @@ My work spans infrastructure transformation, backup & disaster recovery engineer
 - Disaster recovery architecture refinement  
 - Infrastructure security hardening  
 - Performance engineering for variable workloads  
-- Sustainable and ESG-aligned IT modernization  
+- Sustainable and ESG-aligned IT modernization
+- Direct connect connectivity to saleforce
+- MIgration projects (MAP, Map Lite)
+- AI-ML
+- Cost Optimization
+- Enterprise Modernisation (Containers and Microservices)
 
 ---
 
@@ -100,27 +73,6 @@ My work spans infrastructure transformation, backup & disaster recovery engineer
 
 **Cloud Platform**
 - Amazon Web Services (AWS)
-
-**Storage**
-- Amazon S3 (Intelligent-Tiering, Lifecycle Policies)
-- Amazon FSx for Windows
-- EBS Snapshots
-
-**Compute & Scaling**
-- EC2
-- Auto Scaling Groups
-- Application Load Balancer
-
-**Security**
-- IAM Architecture
-- Encryption (SSE-S3 / SSE-KMS)
-- Security Groups & NACLs
-- Vulnerability Assessment
-
-**Monitoring**
-- SNS
-- Log Archival & Retention
-- Backup Failure Alerting
 
 ---
 
